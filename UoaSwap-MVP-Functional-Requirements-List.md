@@ -5,7 +5,7 @@ Feature | Detailed Description | Remarks / Acceptance Criteria
 UoA Email Login | Authenticate via Google OAuth; only allow emails ending in @auckland.ac.nz or corresponding UPIs. | Successfully retrieve basic user info (Name, Email, UPI) upon login.
 Auto-Credit Reward | New users receive a one-time 1,000-point bonus automatically upon successful registration. | Point changes must be recorded in the credit transaction history.
 My Listings (Resources/Items) | Users can view a list of all study materials and marketplace items they have uploaded/posted. | Supports "Edit" or "Delete" operations for each listing.
-Profile Display | Display user avatar (fetched from Google), name, and current credit balance. | Credit balance must update in real-time.
+Profile Display | Display user avatar (fetched from Default avatar), name, and current credit balance. | Credit balance must update in real-time.
 
 
 ***
