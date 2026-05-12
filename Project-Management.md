@@ -14,7 +14,7 @@
 
 ## Documentation
 - [[Project Overview]]
-- [[Meeting-Week-1]]
+- [[Meeting minutes]]
 - [[Task-Allocation]]
 - [[Frontend]]
 - [[Backend]]
