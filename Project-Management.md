@@ -7,10 +7,10 @@
 - Seul Lee 
 - Xiting Li
 - Theresa Zhu 
-## Project Structure and Responsibility( will be updated)
-- Frontend(React)
-- Backend(Express)
-- Database(MongoDB)
+## Project Structure 
+- Frontend : React + React Router + Vite + TinyMCE
+- Backend : Node.js + Express + JWT + bcryptjs
+- Database : MongoDB
 
 ## Documentation
 - [[Project Overview]]
