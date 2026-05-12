@@ -7,7 +7,7 @@
 - Seul Lee 
 - Xiting Li
 - Theresa Zhu 
-## Project Structure
+## Project Structure and Responsibility( will be updated)
 - Frontend(React)
 - Backend(Express)
 - Database(MongoDB)
