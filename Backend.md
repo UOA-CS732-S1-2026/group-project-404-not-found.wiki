@@ -1,0 +1,173 @@
+API Structure Evolution
+=======================
+
+Overview
+--------
+
+This document summarizes the evolution of the backend API architecture throughout the project development process. The API design progressed from an initial feature-level proposal into a modular, scalable, and maintainable backend structure following RESTful principles and separation of concerns.
+
+* * * * *
+
+1\. Initial API Definition
+==========================
+
+### *(First-meeting-output / second-suggestion-api)*
+
+Core Tasks
+----------
+
+Defined the foundational API endpoints required for the service by separating them into domain-based categories:
+
+-   User
+-   Course
+-   Material
+-   Marketplace
+-   Authentication
+-   My Page
+
+Key Improvements
+----------------
+
+-   Reflected practical business logic such as:
+    -   User profile updates\
+        `PATCH /api/users/:id`
+    -   Filtering functionality\
+        `?course=CS101&year=2026`
+-   Separated permissions between:
+    -   General user APIs
+    -   Personal "My Page" APIs
+-   Organized APIs based on actual user interaction flows and service requirements.
+
+* * * * *
+
+2\. Architecture Design & Modularization
+========================================
+
+### *(API-basic-Structure-v1)*
+
+Core Tasks
+----------
+
+Evolved the API from a simple endpoint list into a structured backend architecture using the:
+
+-   Router
+-   Controller
+-   DAO (Data Access Object)
+
+pattern.
+
+Key Improvements
+----------------
+
+### Separation of Concerns (SoC)
+
+-   Split routing logic into domain-specific files:
+    -   `api-auth.js`
+    -   `api-me.js`
+    -   `api-marketplace.js`
+    -   etc.
+-   Centralized route management through:
+    -   `api.js`
+
+This improved maintainability and readability.
+
+### Middleware Integration
+
+Introduced middleware layers for:
+
+-   Authentication handling (`auth-middleware`)
+-   Administrator authorization (`admin-middleware`)
+
+This strengthened security and access control.
+
+### Data Access Layer
+
+Created a dedicated `data/` directory containing domain-based DAO files.
+
+Benefits:
+
+-   Isolated database logic
+-   Improved code modularity
+-   Easier future database migration and maintenance
+
+* * * * *
+
+3\. Admin Features & Advanced API Structure
+===========================================
+
+### *(Detailed API-basic-Structure-v1)*
+
+Core Tasks
+----------
+
+Expanded the system by implementing administrator-only API functionality for platform management.
+
+Key Improvements
+----------------
+
+-   Managed admin routes separately using:
+
+    ```
+    router.use("/admin", ...)
+    ```
+
+-   Added administrator permissions for:
+    -   User management
+    -   Material management
+    -   Marketplace management
+-   Implemented admin-only:
+    -   Delete operations
+    -   Edit/update operations
+    -   Content moderation functionality
+
+This established a clearer permission hierarchy between normal users and administrators.
+
+* * * * *
+
+4\. Final API Structure & Optimization
+======================================
+
+### *(API-basic-Structure-v2-final)*
+
+Core Tasks
+----------
+
+Finalized the overall routing structure and standardized endpoint naming conventions.
+
+Key Improvements
+----------------
+
+### RESTful API Refinement
+
+Improved endpoint consistency and readability by organizing routes around resource-oriented structures.
+
+Examples:
+
+-   Optimized `/me` sub-routes
+-   Refined marketplace and material management paths
+
+### Scalability Enhancement
+
+Designed the architecture for future extensibility.
+
+New domains can now be added simply by:
+
+1.  Creating a new router module
+2.  Registering it inside `api.js`
+
+This minimized coupling and maximized scalability for future development.
+
+* * * * *
+
+Final Outcome
+=============
+
+The API architecture evolved into a:
+
+-   Modular
+-   Maintainable
+-   Secure
+-   RESTful
+-   Scalable
+
+backend structure suitable for collaborative full-stack development and future feature expansion.![alt](url)
