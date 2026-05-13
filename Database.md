@@ -46,6 +46,7 @@ After frontend/backend API testing was completed, MongoDB was integrated into th
 ## Core Tasks
 
 - Integrated MongoDB and Mongoose into the backend system
+- Implemented MongoDB/Mongoose schemas for users, courses, materials, marketplaceitems, creditlogs, and unlockedmaterials
 - Replaced old DAO/mock-data queries with MongoDB/Mongoose query methods
 - Updated create, delete, and query APIs to support database operations
 - Adjusted backend API files under:
