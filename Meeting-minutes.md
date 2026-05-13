@@ -1,8 +1,3 @@
-Since we need to complete the meeting minutes for **7 weeks**, we can infer the actual project progress by referring to the GitHub [Commit History](https://github.com/UOA-CS732-S1-2026/group-project-404-not-found/commits/main/).
-
-Below is a draft of the weekly meeting minutes. You can directly copy this content to the **[Meeting minutes](https://github.com/UOA-CS732-S1-2026/group-project-404-not-found/wiki/Meeting-minutes)** page on the Wiki.
-
----
 
 ## Weekly Meeting Minutes - Team 404 NOT FOUND
 
@@ -42,7 +37,7 @@ Below is a draft of the weekly meeting minutes. You can directly copy this conte
 
 * Backend environment setup and configuration of `package.json`.
 
-* Begin writing the core API: [User Authentication (JWT)](https://www.google.com/search?q=https://github.com/UOA-CS732-S1-2026/group-project-404-not-found/commit/516c302) and data validation logic.
+* Begin writing the core API: [User Authentication (JWT)] and data validation logic.
 
 * `sueee-seul` is responsible for building the main API routing skeleton.
 
@@ -54,7 +49,7 @@ Below is a draft of the weekly meeting minutes. You can directly copy this conte
 
 * **Main Content**:
 
-* Advance the [Admin Course Patch](https://www.google.com/search?q=https://github.com/UOA-CS732-S1-2026/group-project-404-not-found/commit/3d5170a) feature.
+* Advance the [Admin Course Patch] feature.
 
 * Initial front-end page integration, handling cross-domain (CORS) policy adjustments.
 
@@ -68,7 +63,7 @@ Below is a draft of the weekly meeting minutes. You can directly copy this conte
 
 * **Main Content**:
 
-* **Key Commits**: Completed integration with [MarketPlacePage](https://www.google.com/search?q=https://github.com/UOA-CS732-S1-2026/group-project-404-not-found/commit/11ef1bc) and the document upload function.
+* **Key Commits**: Completed integration with [MarketPlacePage] and the document upload function.
 
 * Implemented credit history tracking.
 
@@ -82,7 +77,7 @@ Below is a draft of the weekly meeting minutes. You can directly copy this conte
 
 * **Main Content:**
 
-* **Architecture Upgrade:** Migrating the data access layer from memory to [Mongoose/MongoDB](https://www.google.com/search?q=https://github.com/UOA-CS732-S1-2026/group-project-404-not-found/commit/27cfffd).
+* **Architecture Upgrade:** Migrating the data access layer from memory to [Mongoose/MongoDB].
 
 * Introducing a database initialization script (Seeding script) to automatically populate test data.
 
@@ -96,9 +91,9 @@ Below is a draft of the weekly meeting minutes. You can directly copy this conte
 
 * **Main Content:**
 
-* **Feature Optimization:** Introduced Google Verify CAPTCHA functionality ([commit cb2d737](https://www.google.com/search?q=https://github.com/UOA-CS732-S1-2026/group-project-404-not-found/commit/cb2d737)).
+* **Feature Optimization:** Introduced Google Verify CAPTCHA functionality ([commit cb2d737]).
 
-* **Testing & Deployment:** Built a front-end testing environment using Vitest and the Testing Library, and completed the [LandingPage test](https://www.google.com/search?q=https://github.com/UOA-CS732-S1-2026/group-project-404-not-found/commit/f2632e3).
+* **Testing & Deployment:** Built a front-end testing environment using Vitest and the Testing Library, and completed the [LandingPage test].
 
 * Cleaned up redundant code and improved the README deployment documentation.
 
