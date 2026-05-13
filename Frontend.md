@@ -18,6 +18,10 @@ Established the foundational frontend environment and implemented the core desig
 *   **Aesthetic & Animation**
     *   Introduced **Framer Motion** to handle smooth page transitions, micro-interactions, and a dynamic landing page, greatly enhancing the user experience.
 
+[Login Page](https://github.com/user-attachments/assets/cd01ba1f-a3d7-4279-a52f-53758a8b6b9e)
+
+
+
 ## 2. Static Page Development & Routing
 *(Static-UI-building / React-Router-integration)*
 
