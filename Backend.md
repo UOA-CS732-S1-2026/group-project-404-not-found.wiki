@@ -4,7 +4,7 @@ API Structure Evolution
 Overview
 --------
 
-This document summarizes the evolution of the backend API architecture throughout the project development process. The API design progressed from an initial feature-level proposal into a modular, scalable, and maintainable backend structure following RESTful principles and separation of concerns.
+This page describes the evolution of the backend API architecture throughout the project development process. The API design went through four major refinement stages, starting from an initial feature-level definition and progressively evolving into a modular, scalable, and maintainable backend system.
 
 * * * * *
 
