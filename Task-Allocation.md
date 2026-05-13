@@ -59,3 +59,4 @@ Core Responsibilities by Team Member
 - Sorted out project documents and standardized interface parameter specifications
 - Coordinated cross-module docking problems and promoted smooth project progress
 - Participated in demand sorting and function adjustment based on MVP requirements
+- Fixed and revised MongoDB related code to correct logic errors and data access issues
