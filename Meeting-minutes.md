@@ -1,6 +1,8 @@
 
 ## Weekly Meeting Minutes - Team 404 NOT FOUND
 
+our team usually fixed meeting date on every monday 4-6pm. And when we have mid term break, we did online meeting via zoom, and the Weekly Meeting are as followed:
+
 ### Week 1: Project Kick-off (March 16, 2026)
 
 * **Attendees**: All members
