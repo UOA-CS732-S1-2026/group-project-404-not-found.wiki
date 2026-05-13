@@ -170,4 +170,4 @@ The API architecture evolved into a:
 -   RESTful
 -   Scalable
 
-backend structure suitable for collaborative full-stack development and future feature expansion.![alt](url)
+backend structure suitable for collaborative full-stack development and future feature expansion.!
