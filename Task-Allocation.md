@@ -55,4 +55,7 @@ Core Responsibilities by Team Member
 
 #### Wei Wang
 
-- 
+- Collected and sorted out course-related data to ensure data integrity and accuracy
+- Sorted out project documents and standardized interface parameter specifications
+- Coordinated cross-module docking problems and promoted smooth project progress
+- Participated in demand sorting and function adjustment based on MVP requirements
