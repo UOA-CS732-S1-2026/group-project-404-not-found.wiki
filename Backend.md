@@ -23,7 +23,7 @@ Defined the foundational API endpoints required for the service by separating th
 -   Material
 -   Marketplace
 -   Authentication
--   My Page
+-   My Profile
 
 Key Improvements
 ----------------
@@ -35,7 +35,7 @@ Key Improvements
         `?course=CS101&year=2026`
 -   Separated permissions between:
     -   General user APIs
-    -   Personal "My Page" APIs
+    -   Personal "My Profile" APIs
 -   Organized APIs based on actual user interaction flows and service requirements.
 
 * * * * *
