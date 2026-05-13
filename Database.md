@@ -24,8 +24,10 @@ The database structure was designed to support the core platform features, inclu
 - Discussed admin/user role structure and points system logic
 - Prepared the database structure for future frontend/backend integration
 
----
 
+<img width="2220" height="2286" alt="exported_image (2)" src="https://github.com/user-attachments/assets/067972c9-30c2-41b6-b846-bb2ab186972f" />
+
+---
 # 2. Temporary DAO/Mock Data Development Phase
 
 Before MongoDB integration, the frontend and backend teams temporarily used DAO/mock data structures for frontend/backend testing and API connection verification. The database design later needed to align with these temporary structures during MongoDB migration.
