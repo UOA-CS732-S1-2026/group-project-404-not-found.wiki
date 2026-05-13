@@ -16,6 +16,11 @@ Core Responsibilities by Team Member
 -   Built course searching and course detail pages
 -   Fixed frontend bugs and improved UI functionality
 
+#### Wei Wang
+
+- Cooperated in full-process system debugging and joint front-end and back-end joint testing
+- Optimized page interaction logic and optimized user operation experience
+
 * * * * *
 
 ### Backend Development
@@ -47,3 +52,7 @@ Core Responsibilities by Team Member
 -   Supported API migration and backend database operations
 -   Provided database support for backend development and integration
 -   Assisted with database testing and compatibility debugging across frontend and backend
+
+#### Wei Wang
+
+- 
