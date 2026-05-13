@@ -9,7 +9,7 @@
 
 * **Project Topic Selection**: **UoaSwap**, a campus resource exchange platform.
 
-* **Initialization of the GitHub repository, completing [Personalized repo setup](https://www.google.com/search?q=https://github.com/UOA-CS732-S1-2026/group-project-404-not-found/commit/837ea42).
+* **Initialization of the GitHub repository, completing [Personalized repo setup].
 
 * **Initial discussion of MVP features:** User login, document upload, and points system.
 
