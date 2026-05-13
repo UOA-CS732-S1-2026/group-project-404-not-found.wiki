@@ -46,3 +46,4 @@ Core Responsibilities by Team Member
 -   Integrated MongoDB into the backend system
 -   Supported API migration and backend database operations
 -   Provided database support for backend development and integration
+-   Assisted with database testing and compatibility debugging across frontend and backend
