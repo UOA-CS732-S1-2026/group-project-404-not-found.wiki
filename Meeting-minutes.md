@@ -16,6 +16,8 @@
 * **This Week's Goals**: Improve the Wiki basic documentation and functional requirements analysis.
 
 ### Week 2: Requirement Analysis & Design (March 23, 2026)
+<img width="1125" height="2436" alt="92882af95059f5a1048f5739d8ffffe9" src="https://github.com/user-attachments/assets/afc03f7f-95c0-4ff5-b973-1ca62bc6c4fd" />
+
 
 * **Attendees:** All members
 
