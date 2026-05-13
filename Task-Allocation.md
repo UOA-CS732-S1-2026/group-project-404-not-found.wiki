@@ -6,9 +6,11 @@ Core Responsibilities by Team Member
 #### Yuning Fan
 
 -   Built frontend pages for authentication, user profile, edit profile, marketplace, and related features
--   Implemented admin-side frontend functionality
--   Performed full-stack integration between frontend and backend systems
--   Managed project deployment and deployment-related integration tasks
+-   Developed the Admin Dashboard for global data management. Completed API integration for Marketplace, Materials, and Profile modules.
+-   Performed full-stack integration：Resolved CORS issues and bridged React with Node.js. Refactored the entire system's data logic from numeric IDs to MongoDB _id strings.
+-   DevOps & QA: Managed Vercel/Render deployments and Google OAuth refactoring. Established the automated testing suite using Vitest and React Testing Library.
+-   Database & Storage: Led the migration from in-memory arrays to MongoDB. Implemented GridFS for cloud-based file storage (PDFs & Avatars), ensuring data persistence on Render/Vercel.
+
 
 #### Theresa Zhu
 
