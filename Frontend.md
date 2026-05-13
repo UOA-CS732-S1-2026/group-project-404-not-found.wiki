@@ -18,9 +18,17 @@ Established the foundational frontend environment and implemented the core desig
 *   **Aesthetic & Animation**
     *   Introduced **Framer Motion** to handle smooth page transitions, micro-interactions, and a dynamic landing page, greatly enhancing the user experience.
 
-[Login Page](https://github.com/user-attachments/assets/cd01ba1f-a3d7-4279-a52f-53758a8b6b9e)
-
-
+[Login Page](https://github.com/user-attachments/assets/cd01ba1f-a3d7-4279-a52f-53758a8b6b9e);
+[Home Page](https://github.com/user-attachments/assets/d06ea87e-2104-4e2e-978d-fe297f650f0a);
+[Course Search Page](https://github.com/user-attachments/assets/0bf28ce5-3c4b-4694-a018-096a54018bfe);
+[Course Detail Page](https://github.com/user-attachments/assets/3824046e-6574-4367-9521-9676f118c4bf);
+[Material Page](https://github.com/user-attachments/assets/d2813087-5900-4f03-9f25-6e7a280449f8);
+[Market Place Page](https://github.com/user-attachments/assets/541412e0-3b37-4321-bc40-9319bcb58d49);
+[Market Place Detail Page](https://github.com/user-attachments/assets/d9269d0a-3c51-486a-a0ba-1d4ee844104a);
+[Profile Page](https://github.com/user-attachments/assets/ee4ee160-5de8-45bc-82f4-a6f8109d7197);
+[Material Upload Page](https://github.com/user-attachments/assets/bd4f70da-a7ab-4b58-838a-d04dc7822b0e);
+[Market Place Upload Page](https://github.com/user-attachments/assets/c096aef6-ffa3-4c23-8b40-8c5ad45f973c);
+[Edit Profile Page](https://github.com/user-attachments/assets/86b8526f-1c84-4286-9108-21f2ca93b278);
 
 ## 2. Static Page Development & Routing
 *(Static-UI-building / React-Router-integration)*
