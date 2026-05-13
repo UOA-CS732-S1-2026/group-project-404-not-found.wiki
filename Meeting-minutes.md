@@ -16,7 +16,8 @@
 * **This Week's Goals**: Improve the Wiki basic documentation and functional requirements analysis.
 
 ### Week 2: Requirement Analysis & Design (March 23, 2026)
-<img width="1125" height="2436" alt="92882af95059f5a1048f5739d8ffffe9" src="https://github.com/user-attachments/assets/afc03f7f-95c0-4ff5-b973-1ca62bc6c4fd" />
+
+<img width="713" height="1314" alt="image" src="https://github.com/user-attachments/assets/9a52e985-2f8b-4c0f-8b16-570f508b2959" />
 
 
 * **Attendees:** All members
@@ -32,6 +33,8 @@
 * **This Week's Goal:** Complete the database schema design.
 
 ### Week 3: Backend Foundation (March 30, 2026)
+<img width="832" height="910" alt="734521b29bf2490b14e644be6f140ee9" src="https://github.com/user-attachments/assets/974a7ab6-6f4e-438f-86fc-036bc721c3b7" />
+
 
 * **Attendees:** All members
 
@@ -46,6 +49,7 @@
 * **This Week's Goal**: Ensure smooth user registration and login processes.
 
 ### Week 4: Feature Expansion & Initial Frontend (2026-04-06)
+<img width="1214" height="974" alt="41c4916f66abc061a3caff6a3481f7bc" src="https://github.com/user-attachments/assets/d8eafc38-5f32-4e57-9a57-5614e137b177" />
 
 * **Attendees**: All members
 
@@ -60,6 +64,8 @@
 * **This Week's Goal**: Implement complete CRUD user management.
 
 ### Week 5: Integration & MVP Core (2026-04-13)
+<img width="1134" height="932" alt="17a2db99b1890b21bf744bec763e0c9e" src="https://github.com/user-attachments/assets/85ab969e-3a6a-47c6-a95f-9157336f9433" />
+
 
 * **Attendees**: All members
 
@@ -74,6 +80,7 @@
 * **This Week's Goal**: Ensure a closed loop for the MVP core process (upload-search-download).
 
 ### Week 6: Database Migration & Refactoring (April 27, 2026)
+<img width="1168" height="830" alt="image" src="https://github.com/user-attachments/assets/eaf07f58-8be6-41fa-81f6-6c4207313f04" />
 
 * **Attendees:** All members
 
@@ -88,6 +95,9 @@
 * **This Week's Goal:** Complete the MongoDB persistence of all data.
 
 ### Week 7: Final Polish & Testing (May 11, 2026)
+<img width="911" height="626" alt="image" src="https://github.com/user-attachments/assets/cb5da5ac-3715-4be2-b44b-b57f3b0cf519" />
+<img width="911" height="626" alt="image" src="https://github.com/user-attachments/assets/cf41fd9d-24ff-45ab-b98c-dc48501f5cf5" />
+
 
 * **Attendees:** All members
 
