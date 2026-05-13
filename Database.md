@@ -8,6 +8,8 @@ This page describes the development process of the database system throughout th
 
 # 1. Initial Database Design
 
+The database structure was designed to support the core platform features, including user management, course materials, marketplace functionality, and the points system.
+
 ## Core Tasks
 
 - Designed the initial database schema and overall database structure
