@@ -16,10 +16,7 @@ Core Responsibilities by Team Member
 -   Built course searching and course detail pages
 -   Fixed frontend bugs and improved UI functionality
 
-#### Wei Wang
 
-- Cooperated in full-process system debugging and joint front-end and back-end joint testing
-- Optimized page interaction logic and optimized user operation experience
 
 * * * * *
 
@@ -60,3 +57,5 @@ Core Responsibilities by Team Member
 - Coordinated cross-module docking problems and promoted smooth project progress
 - Participated in demand sorting and function adjustment based on MVP requirements
 - Fixed and revised MongoDB related code to correct logic errors and data access issues
+- Cooperated in full-process system debugging and joint front-end and back-end joint testing
+- Optimized page interaction logic and optimized user operation experience
