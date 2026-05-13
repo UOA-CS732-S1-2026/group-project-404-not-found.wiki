@@ -12,6 +12,8 @@ This page describes the evolution of the backend API architecture throughout the
 ==========================
 
 ### *(First-meeting-output / second-suggestion-api)*
+![Uploading 1.First-meeting-output.png…]()
+
 
 Core Tasks
 ----------
@@ -42,6 +44,7 @@ Key Improvements
 
 2\. Architecture Design & Modularization
 ========================================
+<img width="18432" height="25085" alt="2 second-suggestion-api" src="https://github.com/user-attachments/assets/11e7cf02-f834-418e-8377-996b6384da24" />
 
 Core Tasks
 ----------
@@ -92,6 +95,7 @@ Benefits:
 
 3\. Admin Features & Advanced API Structure
 ===========================================
+![Uploading 3.API-Structure-0504-v1.jpg…]()
 
 Core Tasks
 ----------
@@ -122,6 +126,7 @@ This established a clearer permission hierarchy between normal users and adminis
 
 4\. Final API Structure & Optimization
 ======================================
+![Uploading 4.API-basic-Structure-0504-v2-final.jpg…]()
 
 Core Tasks
 ----------
